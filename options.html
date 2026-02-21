@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>env-badge 設定</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>env-badge 設定</h1>
+      <table id="rules-table">
+        <thead>
+          <tr>
+            <th>URLパターン</th>
+            <th>テキスト</th>
+            <th>背景色</th>
+            <th>位置</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="rules-body"></tbody>
+      </table>
+      <div class="actions">
+        <button id="add-btn" type="button">+ ルール追加</button>
+        <button id="save-btn" type="button">保存</button>
+      </div>
+      <p id="status"></p>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

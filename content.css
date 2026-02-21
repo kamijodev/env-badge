@@ -1,0 +1,14 @@
+#env-badge-indicator {
+  position: fixed;
+  z-index: 2147483647;
+  padding: 4px 10px;
+  color: #fff;
+  font-family: "Hack Nerd Font", monospace;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  opacity: 0.75;
+  pointer-events: none;
+  user-select: none;
+}
